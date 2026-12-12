@@ -1,6 +1,6 @@
 # FOYU API client for Python
 
-**`foyu` is the Python client for the FOYU API: browse the FOYU Agent Store, submit your agent, and read or write through Commerce Tools with a developer API key.** It uses the standard library only and runs on Python 3.9 and later.
+**`foyu` is the Python client for the FOYU API: browse the FOYU Agent Store, submit your agent, and read or write through Commerce Tools with a developer API key.** It uses the standard library only and runs on Python 3.10 and later.
 
 [foyu.ai](https://foyu.ai) · [API docs](https://foyu.ai/docs/api) · [OpenAPI](https://github.com/FOYUAgenticCommerceStack/foyu-openapi) · [MCP servers](https://foyu.ai/docs/mcp)
 

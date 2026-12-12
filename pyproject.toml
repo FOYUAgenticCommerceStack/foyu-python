@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "FOYU API client for Python: the Agent Store, agent submissions and Commerce Tools with a developer key, plus any FOYU API route."
 readme = "README.md"
 license = "Apache-2.0"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 authors = [{ name = "FOYU" }]
 keywords = ["foyu", "agentic commerce", "ai agents", "api client"]
 classifiers = ["Programming Language :: Python :: 3", "Operating System :: OS Independent"]

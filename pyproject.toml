@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "foyu"
+version = "0.1.0"
+description = "FOYU API client for Python: the Agent Store, agent submissions and Commerce Tools with a developer key, plus any FOYU API route."
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.9"
+authors = [{ name = "FOYU" }]
+keywords = ["foyu", "agentic commerce", "ai agents", "api client"]
+classifiers = ["Programming Language :: Python :: 3", "Operating System :: OS Independent"]
+
+[project.urls]
+Homepage = "https://foyu.ai/developers"
+Documentation = "https://foyu.ai/docs/api"
+Source = "https://github.com/FOYUAgenticCommerceStack/foyu-python"
+
+[tool.setuptools.packages.find]
+where = ["src"]

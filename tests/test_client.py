@@ -22,7 +22,7 @@ class ClientTest(unittest.TestCase):
 
     def test_tool_call_gets_an_idempotency_key(self):
         t = Fake()
-        FoyuClient("k", transport=t).call_tool("c1", "stock.update", {"sku": "A", "inStock": 3})
+        FoyuClient("k", transport=t).call_tool("c1", "stock.update", {"sku": "A", "inStock": True})
         sent = json.loads(t.requests[0].data)
         self.assertTrue(sent["idempotencyKey"].startswith("idem_"))
         self.assertEqual(sent["action"], "stock.update")

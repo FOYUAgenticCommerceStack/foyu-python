@@ -15,7 +15,7 @@ foyu = FoyuClient(os.environ["FOYU_API_KEY"])
 store = foyu.agent_store()            # certified agents, ranked by results, never by payment
 foyu.submit_agent(manifest)           # each new version goes back to review
 result = foyu.call_tool(              # FOYU's policy engine allows, asks or denies every write
-    "conn_...", "stock.update", {"sku": "OAT-1L", "inStock": 24},
+    "conn_...", "stock.update", {"sku": "OAT-1L", "inStock": True},
 )
 ```
 
